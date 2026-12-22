@@ -1,4 +1,4 @@
-# Hi, I'm Dhia
+# Hi, I'm Dhiaa
 
 I build machine learning models and web interfaces. My recent work explores how to take a model from training in Python to an API that other applications can use.
 
