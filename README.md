@@ -1,18 +1,91 @@
-# Hi, I'm Dhiaa
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Dhiaa — ideas into interfaces. Models, experiments and experiences for the web." width="100%" />
+</p>
 
-I build machine learning models and web interfaces. My recent work explores how to take a model from training in Python to an API that other applications can use.
+<p align="center">
+  <a href="https://github.com/DHiaa03/portfolio">Portfolio source</a> &nbsp;·&nbsp;
+  <a href="https://overknit-scroll.vercel.app/">Explore OVER.KNIT</a> &nbsp;·&nbsp;
+  <a href="mailto:mouhamedhamani492@gmail.com">Get in touch</a>
+</p>
 
-[Portfolio source](https://github.com/DHiaa03/portfolio) · [Email me](mailto:mouhamedhamani492@gmail.com)
+<br />
+
+### Hello, I'm Dhiaa.
+
+I build machine learning models and web interfaces, exploring the space between an idea and something people can actually use. I enjoy understanding how things work—from training a model in Python to shaping the details of an interactive experience.
+
+**Currently exploring** &nbsp; Machine learning · Creative web · Thoughtful product experiences
+
+<br />
 
 ## Selected work
 
-| Project | What I built | Tools |
-| --- | --- | --- |
-| [ASL alphabet recognition](https://github.com/DHiaa03/sign_language_cnn) | A convolutional network trained from scratch to classify images of ASL hand signs. | TensorFlow, FastAPI, Docker |
-| [Network intrusion detection](https://github.com/DHiaa03/CYBER_MODEL) | A neural classifier for NSL-KDD traffic records, with a comparison of validation and held-out test results. | Python, FastAPI |
-| [Clinic Hamani](https://github.com/DHiaa03/clinic_hamani) | A directory prototype for finding medical specialists. | Next.js, TypeScript |
-| [LGPSM](https://github.com/DHiaa03/hero-) | A fashion landing page with a spotlight that reveals a second image as the pointer moves. | React, Tailwind CSS, Vite |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## How I learned machine learning
+**01 / INTERACTIVE WEB**
 
-I started with an [ID3 decision tree](https://github.com/DHiaa03/first-model-app) to see how a model splits data into classes. I then moved to neural networks for network traffic and convolutional networks for images. The [ASL project](https://github.com/DHiaa03/sign_language_cnn#readme) brings training, inference and deployment together in one repository.
+### [OVER.KNIT ↗](https://github.com/DHiaa03/interactive-scroll-site)
+
+A fashion storefront concept with a scroll-driven video lookbook, wishlist, cart and three languages.
+
+`React` &nbsp; `Vite` &nbsp; `Tailwind CSS`
+
+[Experience the live site →](https://overknit-scroll.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+**02 / MACHINE LEARNING**
+
+### [ASL alphabet recognition ↗](https://github.com/DHiaa03/sign_language_cnn)
+
+A CNN trained from scratch to classify hand signs, with an honest investigation into the gap between benchmark accuracy and real-world performance.
+
+`TensorFlow` &nbsp; `FastAPI` &nbsp; `Docker`
+
+[Explore the project →](https://github.com/DHiaa03/sign_language_cnn)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / MACHINE LEARNING**
+
+### [Network intrusion detection ↗](https://github.com/DHiaa03/CYBER_MODEL)
+
+A neural classifier for NSL-KDD network traffic records, with validation and held-out test results.
+
+`Python` &nbsp; `FastAPI`
+
+[Explore the project →](https://github.com/DHiaa03/CYBER_MODEL)
+
+</td>
+<td width="50%" valign="top">
+
+**04 / WEB APPLICATION**
+
+### [Clinic Hamani ↗](https://github.com/DHiaa03/clinic_hamani)
+
+A directory prototype for finding medical specialists, built with a modern web stack.
+
+`Next.js` &nbsp; `TypeScript`
+
+[Explore the project →](https://github.com/DHiaa03/clinic_hamani)
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## From curiosity to craft
+
+My machine learning journey started with an [ID3 decision tree](https://github.com/DHiaa03/first-model-app), then moved through neural networks and computer vision. Each project is a chance to understand a little more deeply, test assumptions and build something useful along the way.
+
+<p align="center">
+  <br />
+  <sub>Thanks for stopping by. Let's build something interesting.</sub>
+</p>
