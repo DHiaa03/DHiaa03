@@ -1,91 +1,50 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Dhiaa — ideas into interfaces. Models, experiments and experiences for the web." width="100%" />
-</p>
+<img src="assets/dusk-0.svg" width="100%" alt="Dhiaa • Machine learning, creative web and 3D" />
 
 <p align="center">
-  <a href="https://github.com/DHiaa03/portfolio">Portfolio source</a> &nbsp;·&nbsp;
-  <a href="https://overknit-scroll.vercel.app/">Explore OVER.KNIT</a> &nbsp;·&nbsp;
-  <a href="mailto:mouhamedhamani492@gmail.com">Get in touch</a>
+  <a href="https://github.com/DHiaa03/portfolio"><img alt="Portfolio source" src="https://img.shields.io/badge/Portfolio-Source-c79aef?style=flat-square&amp;labelColor=30203e" /></a>
+  <a href="https://github.com/DHiaa03?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-c79aef?style=flat-square&amp;labelColor=30203e" /></a>
+  <a href="mailto:mouhamedhamani492@gmail.com"><img alt="Email Dhiaa" src="https://img.shields.io/badge/Email-Contact-c79aef?style=flat-square&amp;labelColor=30203e" /></a>
 </p>
 
-<br />
+## ✦ About me
 
-### Hello, I'm Dhiaa.
+I'm **Dhiaa**. I build interactive websites, 3D worlds and machine learning models. In [Kasumi](https://kasumi-citadel.vercel.app/), you can walk across a wooden bridge at dusk. In [OVER.KNIT](https://overknit-scroll.vercel.app/), your scroll controls the pace of a fashion film.
 
-I build machine learning models and web interfaces, exploring the space between an idea and something people can actually use. I enjoy understanding how things work—from training a model in Python to shaping the details of an interactive experience.
+My first machine learning project was an [ID3 decision tree](https://github.com/DHiaa03/first-model-app). These days I'm especially interested in what happens when a model meets data I collected myself.
 
-**Currently exploring** &nbsp; Machine learning · Creative web · Thoughtful product experiences
+## 🛠️ Tech stack
 
-<br />
+**Web & 3D**  
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,blender" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Three.js and Blender" height="42" />
 
-## Selected work
+**Machine learning & deployment**  
+<img src="https://skillicons.dev/icons?i=python,tensorflow,fastapi,docker" alt="Python, TensorFlow, FastAPI and Docker" height="42" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 / INTERACTIVE WEB**
-
-### [OVER.KNIT ↗](https://github.com/DHiaa03/interactive-scroll-site)
-
-A fashion storefront concept with a scroll-driven video lookbook, wishlist, cart and three languages.
-
-`React` &nbsp; `Vite` &nbsp; `Tailwind CSS`
-
-[Experience the live site →](https://overknit-scroll.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-**02 / MACHINE LEARNING**
-
-### [ASL alphabet recognition ↗](https://github.com/DHiaa03/sign_language_cnn)
-
-A CNN trained from scratch to classify hand signs, with an honest investigation into the gap between benchmark accuracy and real-world performance.
-
-`TensorFlow` &nbsp; `FastAPI` &nbsp; `Docker`
-
-[Explore the project →](https://github.com/DHiaa03/sign_language_cnn)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 / MACHINE LEARNING**
-
-### [Network intrusion detection ↗](https://github.com/DHiaa03/CYBER_MODEL)
-
-A neural classifier for NSL-KDD network traffic records, with validation and held-out test results.
-
-`Python` &nbsp; `FastAPI`
-
-[Explore the project →](https://github.com/DHiaa03/CYBER_MODEL)
-
-</td>
-<td width="50%" valign="top">
-
-**04 / WEB APPLICATION**
-
-### [Clinic Hamani ↗](https://github.com/DHiaa03/clinic_hamani)
-
-A directory prototype for finding medical specialists, built with a modern web stack.
-
-`Next.js` &nbsp; `TypeScript`
-
-[Explore the project →](https://github.com/DHiaa03/clinic_hamani)
-
-</td>
-</tr>
-</table>
-
-<br />
-
-## From curiosity to craft
-
-My machine learning journey started with an [ID3 decision tree](https://github.com/DHiaa03/first-model-app), then moved through neural networks and computer vision. Each project is a chance to understand a little more deeply, test assumptions and build something useful along the way.
+## 📂 Featured projects
 
 <p align="center">
-  <br />
-  <sub>Thanks for stopping by. Let's build something interesting.</sub>
+  <a href="https://github.com/DHiaa03/kasumi-citadel"><img src="assets/dusk-1.svg" width="49%" alt="Kasumi — explore a floating citadel built with Three.js and Blender" /></a>
+  <a href="https://github.com/DHiaa03/interactive-scroll-site"><img src="assets/dusk-2.svg" width="49%" alt="OVER.KNIT — a scroll-driven knitwear lookbook built with React and Vite" /></a>
+  <a href="https://github.com/DHiaa03/sign_language_cnn"><img src="assets/dusk-3.svg" width="49%" alt="ASL alphabet — classify hand signs with TensorFlow and FastAPI" /></a>
+  <a href="https://github.com/DHiaa03/CYBER_MODEL"><img src="assets/dusk-4.svg" width="49%" alt="Intrusion detection — classify network traffic with Python and FastAPI" /></a>
 </p>
+
+<details>
+<summary><b>✦ Play Kasumi and explore OVER.KNIT</b></summary>
+
+[Walk through Kasumi](https://kasumi-citadel.vercel.app/) or [watch the 29-second trailer](https://dhiaa03.github.io/kasumi-citadel/). Try approaching the paper doors on the bridge.
+
+[Open OVER.KNIT](https://overknit-scroll.vercel.app/) and scroll back and forth to scrub through five scenes. The collection is available in English, French and Arabic.
+
+</details>
+
+<details>
+<summary><b>✦ What I learned from testing my models</b></summary>
+
+My [ASL classifier](https://github.com/DHiaa03/sign_language_cnn) got all 28 benchmark images right. When I changed the camera, background and lighting, it often predicted the wrong letter with high confidence. I now pay closer attention to how the test images were collected.
+
+For [network intrusion detection](https://github.com/DHiaa03/CYBER_MODEL), I compared validation results with performance on a separate NSL-KDD test set.
+
+</details>
+
+<p align="center"><a href="mailto:mouhamedhamani492@gmail.com">Email me</a> · <a href="https://github.com/DHiaa03?tab=repositories">Browse all repositories</a></p>
